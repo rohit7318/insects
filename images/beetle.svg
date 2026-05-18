@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260">
+  <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Left antenna base to mid -->
+    <line x1="88" y1="38" x2="76" y2="20"/>
+    <!-- Left antenna fork 1 -->
+    <line x1="76" y1="20" x2="66" y2="10"/>
+    <!-- Left antenna fork 2 -->
+    <line x1="76" y1="20" x2="72" y2="8"/>
+
+    <!-- Right antenna base to mid -->
+    <line x1="112" y1="38" x2="124" y2="20"/>
+    <!-- Right antenna fork 1 -->
+    <line x1="124" y1="20" x2="134" y2="10"/>
+    <!-- Right antenna fork 2 -->
+    <line x1="124" y1="20" x2="128" y2="8"/>
+
+    <!-- Head: small oval -->
+    <ellipse cx="100" cy="52" rx="18" ry="16"/>
+
+    <!-- Pronotum: wide rounded shape -->
+    <path d="M72 68 Q62 72 60 84 Q60 96 72 101 Q85 106 100 106 Q115 106 128 101 Q140 96 140 84 Q140 72 128 68 Q115 63 100 63 Q85 63 72 68Z"/>
+
+    <!-- Left elytron -->
+    <path d="M72 104
+             Q55 112 50 140
+             Q46 168 50 196
+             Q56 220 72 232
+             Q84 240 100 241
+             L100 104
+             Q86 104 72 104Z"/>
+
+    <!-- Right elytron -->
+    <path d="M128 104
+             Q145 112 150 140
+             Q154 168 150 196
+             Q144 220 128 232
+             Q116 240 100 241
+             L100 104
+             Q114 104 128 104Z"/>
+
+    <!-- Center line -->
+    <line x1="100" y1="104" x2="100" y2="241"/>
+
+    <!-- Abdomen rounded bottom -->
+    <path d="M72 232 Q68 248 76 256 Q87 264 100 265 Q113 264 124 256 Q132 248 128 232"/>
+
+    <!-- Front legs LEFT: out from upper pronotum -->
+    <line x1="62" y1="80" x2="38" y2="68"/>
+    <line x1="38" y1="68" x2="26" y2="60"/>
+    <line x1="38" y1="68" x2="28" y2="74"/>
+
+    <!-- Front legs RIGHT -->
+    <line x1="138" y1="80" x2="162" y2="68"/>
+    <line x1="162" y1="68" x2="174" y2="60"/>
+    <line x1="162" y1="68" x2="172" y2="74"/>
+
+    <!-- Mid legs LEFT -->
+    <line x1="52" y1="150" x2="28" y2="144"/>
+    <line x1="28" y1="144" x2="16" y2="136"/>
+    <line x1="28" y1="144" x2="18" y2="152"/>
+
+    <!-- Mid legs RIGHT -->
+    <line x1="148" y1="150" x2="172" y2="144"/>
+    <line x1="172" y1="144" x2="184" y2="136"/>
+    <line x1="172" y1="144" x2="182" y2="152"/>
+
+    <!-- Back legs LEFT -->
+    <line x1="54" y1="208" x2="30" y2="204"/>
+    <line x1="30" y1="204" x2="18" y2="196"/>
+    <line x1="30" y1="204" x2="20" y2="212"/>
+
+    <!-- Back legs RIGHT -->
+    <line x1="146" y1="208" x2="170" y2="204"/>
+    <line x1="170" y1="204" x2="182" y2="196"/>
+    <line x1="170" y1="204" x2="180" y2="212"/>
+
+  </g>
+</svg>

@@ -1,0 +1,460 @@
+
+:root
+{
+
+/*Add custom variables here*/
+
+      --heading-font-family:'Cormorant',serif;
+      font-weight: 400;
+      letter-spacing: -1px;
+      line-height: 0.9;
+
+}
+
+
+*
+{
+   box-sizing:border-box;
+   margin:0;
+   padding:0;
+}
+
+
+html,body
+{
+   height:100%;
+   width:100%;
+}
+
+body 
+{
+      font-family: 'Poppins',sans-serif;
+      font-weight: 500;
+}
+
+.vertical-text
+{
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-size: 4rem;
+      font-family: var(--heading-font-family);
+      font-weight: 300;
+
+
+     
+}
+
+main 
+{
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+}
+
+.left 
+{
+      background-color: #FEFEFE;
+      height: 100%;
+      width: 100%;
+
+      
+}
+
+
+.left-top,.right-top
+{
+      height: 10vh;
+      width: 100%;
+      display: flex;
+      align-items: center;
+}
+
+.left-top
+{
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+
+
+}
+
+.left-top h2
+{
+      margin-left: 5rem;
+
+      font-family: var(--logo-font-family);
+      font-size: 2rem;
+}
+
+.left-top div 
+{
+      justify-self: center;
+      transform: translateX(-25%);
+      background-color: #F0F0F0;
+      border-radius: 100px;
+
+
+      
+}
+
+.left-top div input 
+{
+      position: relative;
+      background-color: rgba(0, 0, 0, 0.01);
+      outline: none;
+      border: none;
+      width: 100%;
+      height: 2.5rem;
+      width: 300px;
+
+      border-radius: 100px;
+      padding-left: 4.5rem;
+      font-size: large;
+
+}
+
+#search-bar 
+{
+      z-index: 30;
+      position:absolute;
+      top:50%;
+      left:1.5rem;
+      transform:translateY(-40%);
+}
+
+
+.left-bottom 
+{
+      /*  */
+      height: calc(100% - 10vh);
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-left: 5rem;
+
+}
+
+.left-bottom > div 
+{
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      column-gap: 11rem;
+      width: 100%;
+}
+
+
+
+.cards-container 
+{
+      display: flex;
+      flex-direction: column;
+      row-gap: 1.5rem;
+}
+
+.card 
+{
+      display: flex;
+      flex-direction: column;
+      row-gap: 0.6rem;
+      padding-bottom: 1rem;
+}
+
+.card h3 
+{
+      font-weight: 500;
+      font-size: 1.5rem;
+      position:relative;
+      font-family: 'Poppins';
+      
+}
+
+.card h3::after
+{
+      content: '';
+      position:absolute;
+      height: 8px;
+      width: 8px;
+      border-radius: 50%;
+      background-color: orangered;
+      top: 50%;
+      left: -15%;
+      transform: translateY(-60%);
+
+}
+
+.card p 
+{
+      font-weight: 300;
+      font-size: 1.2rem;
+      font-weight: 200;
+}
+
+
+
+.card:not(:last-child)
+{
+      border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+
+
+
+/* Right side */
+.right 
+{
+      height: 100%;
+      width: 100%;
+      background-color: #B93930;
+      
+}
+
+
+.right-top
+{
+      padding-inline: 7rem;
+      height: 10vh;
+}
+
+.right-top .links 
+{
+      height: 100%;
+      width: 100%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+}
+
+
+.right-top .links li 
+{
+      list-style: none;
+}
+a 
+{
+      text-decoration: none;
+      color: #FEFEFE;
+      font-size: 1.3rem;
+      font-weight: 400;
+}
+
+
+.right .right-center-wrapper
+{
+      width: 100%;
+      height: 100%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      
+}
+
+.right-center
+{
+      display: flex;
+      flex-direction: column;
+      row-gap: 3rem;
+}
+
+.right-center h2 
+{
+      font-size: 3rem;
+      color: #FEFEFE;
+      font-weight: 300;
+      font-family: cursive;
+}
+
+
+
+
+.insect-logo-and-details
+{
+      display: flex;
+      align-items: center;
+      column-gap: 3rem;
+}
+
+
+
+
+
+.insect-logo-wrapper
+{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      row-gap: 1rem;
+      border-right: 1px solid rgba(255, 255, 255, 0.766);
+      padding-right: 1rem;
+}
+
+.insect-logo-wrapper span 
+{
+      color: white;
+}
+
+.insect-logo 
+{
+      width: 100px;
+}
+
+.insect-logo img 
+{
+      width: 100%;
+}
+
+
+.insect-details 
+{
+      display: flex;
+      flex-direction: column;
+      row-gap: 1.4rem;
+}
+
+.insect-details .detail 
+{
+      display: flex;
+      column-gap: 0.9rem;
+}
+
+.insect-details .detail > span 
+{
+      /* logo */
+}
+
+.insect-details .detail > div span:first-child
+{
+      font-size: 1.1rem;
+      font-weight: 300;
+}
+
+.insect-details .detail > div span:last-child
+{
+      font-size: 1.2rem;
+      font-weight: 300;
+}
+
+
+
+.insect-details .detail > div
+{
+      display: flex;
+      flex-direction: column;
+      row-gap: 0.4rem;
+
+      color: white;
+}
+
+
+
+/* right bottom */
+
+.right-bottom 
+{
+      color: white;
+      display: flex;
+      flex-direction: column;
+      row-gap: 2rem;
+}
+
+.right-bottom h3 
+{
+      font-size: 2.5rem;
+      color: #DABC92;
+}
+
+.right-bottom > div 
+{
+      display: flex;
+      flex-direction: column;
+      row-gap: 1rem;
+}
+
+.right-bottom .horizontal 
+{
+      display: flex;
+      column-gap: 1rem;
+}
+
+
+.check-box-wrapper
+{
+      width: 40px;
+      height: 18px;
+      background-color: rgba(255, 255, 255, 0.544);
+      border-radius: 100px;
+      position:relative;
+      overflow: hidden;
+      
+}
+
+.circle 
+{
+      height: 100%;
+      aspect-ratio: 1/1;
+      border-radius: 50%;
+      background-color: white;
+      position:absolute;
+      left: 0;
+}
+
+.info 
+{
+      font-size: 1.1rem;
+      font-weight: 300;
+}
+
+
+.right-bottom button
+{
+      background-color: #DABC92;
+      border: none;
+      border-radius: 10px;
+      width: 60%;
+      padding-block: 1rem;
+      font-size: 1.2rem;
+      font-weight: 300;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.image-container 
+{
+      position:absolute;
+
+      position:absolute;
+      top:50%;
+      left:50%;
+      transform:translate(-50%,-50%);
+      
+      width: 900px;
+      
+}
+
+.image-container img 
+{
+      width: 100%;
+}
+
